@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
@@ -6,6 +6,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>SAMS.API</RootNamespace>
     <AssemblyName>SAMS.API</AssemblyName>
+    <UserSecretsId>2ff13dc7-2c74-4453-8aed-b8e89b58cd1e</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
